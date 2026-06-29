@@ -1,0 +1,74 @@
+EduGen – AI Educational Content Generator
+Abstract:
+
+EduGen is an educational content generation system developed using Python and Gradio. It enables students and educators to generate study notes, learning objectives, MCQs, short-answer questions, and summaries by simply entering a topic and selecting a difficulty level. The project aims to simplify educational content preparation through an interactive and user-friendly interface.
+
+Problem Statement:
+
+Preparing educational content manually is time-consuming. Students and teachers require an efficient system that can quickly generate structured study material.
+
+Objectives:
+Generate study notes automatically.
+Generate MCQs.
+Generate short-answer questions.
+Provide learning objectives.
+Build a simple and interactive web application.
+
+Technologies Used:
+Python
+Gradio
+Pandas
+
+System Requirements:
+Hardware:-
+Intel i3 or above
+4GB RAM
+1GB Free Storage
+Software:-
+Windows 10/11
+Python 3.10+
+Visual Studio Code
+
+Methodology:
+User enters topic.
+User selects difficulty.
+Content Generator processes input.
+Study material is generated.
+Results are displayed through Gradio UI.
+
+Features:
+Study Notes
+Learning Objectives
+Real World Applications
+MCQs
+Short Questions
+Summary
+Easy Interface
+
+Advantages:
+Saves time
+User Friendly
+Fast Generation
+Offline Working
+Lightweight
+
+Limitations:
+Uses template-based generation.
+No internet knowledge retrieval.
+No PDF export.
+
+Future Scope:
+Gemini Integration
+ChatGPT Integration
+PDF Download
+Voice Assistant
+Multiple Languages
+
+Conclusion:
+
+EduGen demonstrates how educational content can be generated quickly using Python. The application is simple, interactive, and provides useful learning material for students.
+
+References:
+Python Documentation
+Gradio Documentation
+Pandas Documentation
